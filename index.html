@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CAI - C AI Inference</title>
+  <meta name="description" content="A minimal C interface for running TensorFlow SavedModel inference." />
+  <style>
+    :root { --blue: #0ea5e9; --light-blue: #e0f2fe; --text: #0f172a; --muted: #475569; }
+    body { margin: 0; font-family: Georgia, 'Times New Roman', serif; background: #fff; color: var(--text); }
+    header { background: var(--light-blue); padding: 80px 24px; text-align: center; }
+    header h1 { margin: 0; font-size: 3rem; }
+    header p { color: var(--muted); font-size: 1.2rem; margin-top: 14px; }
+    main { max-width: 720px; margin: 0 auto; padding: 50px 24px; }
+    h2 { color: var(--blue); }
+    .cta { display: inline-block; margin-top: 20px; background: var(--blue); color: #fff; padding: 12px 24px; border-radius: 6px; text-decoration: none; }
+    .cta:hover { filter: brightness(1.1); }
+    footer { text-align: center; padding: 40px; color: var(--muted); border-top: 1px solid #e2e8f0; }
+    code { background: #f1f5f9; padding: 2px 6px; border-radius: 4px; }
+    pre { background: #f1f5f9; padding: 16px; border-radius: 8px; overflow-x: auto; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>CAI</h1>
+    <p>C AI Inference — run TensorFlow SavedModels from pure C</p>
+    <a class="cta" href="https://github.com/Rick21-bit/2025-cai">View on GitHub</a>
+  </header>
+  <main>
+    <h2>What it does</h2>
+    <p>CAI is a stripped down C program that loads a TensorFlow SavedModel using the TensorFlow C API, feeds input tensors and prints predictions. It removes all unrelated tooling so the inference core is easy to read and reuse.</p>
+
+    <h2>Why C?</h2>
+    <p>C inference is fast, portable and easy to embed in servers, command line tools and edge devices. This project shows how to call a modern TensorFlow model without a Python runtime.</p>
+
+    <h2>Quick start</h2>
+    <pre><code>make
+./cai_infer</code></pre>
+
+    <h2>Sample data</h2>
+    <p>The included <code>sample_data.csv</code> shows the format used for training data before exporting the final SavedModel.</p>
+  </main>
+  <footer>
+    Minimal runtime for TensorFlow C API inference.
+  </footer>
+</body>
+</html>

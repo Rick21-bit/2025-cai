@@ -1,0 +1,4 @@
+*.o
+cai_infer
+*.log
+Model/
